@@ -1,0 +1,11 @@
+<button routerLink="/add">Ajouter</button>
+
+<div *ngFor="let s of list" style="border:1px solid black; margin:10px; padding:10px;">
+  <h3>{{ s.title }}</h3>
+  <p>{{ s.description }}</p>
+  <p><strong>Category:</strong> {{ s.category }}</p>
+  <p><strong>Likes:</strong> {{ s.nbLikes }}</p>
+
+  <button (click)="goToDetails(s.id)">Details</button>
+  <button (click)="delete(s.id)">Supprimer</button>
+</div>

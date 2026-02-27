@@ -1,0 +1,24 @@
+<h2>Formulaire d'ajout</h2>
+
+<form [formGroup]="suggestionForm" (ngSubmit)="save()">
+
+  <div>
+    <label>Title:</label>
+    <input type="text" formControlName="title">
+  </div>
+
+  <div>
+    <label>Description:</label>
+    <input type="text" formControlName="description">
+  </div>
+
+  <div>
+    <label>Category:</label>
+    <input type="text" formControlName="category">
+  </div>
+
+  <br>
+
+  <button type="submit">Save</button>
+
+</form>
